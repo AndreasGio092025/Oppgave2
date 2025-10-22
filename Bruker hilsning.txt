@@ -1,0 +1,86 @@
+Bruker hilsning: 
+
+programmet skal spørre brukeren om et spørsmål(nøkkelord)
+hvilke 3 fjell er di størst i verden( Mount Everest, K1 og Kanchenjunga)
+han får da en beskjed ut fra hvilket fjell han velger. Eks K2 " you got that right"
+viss han gir verdi som ikke er en av disse programmene avslutter programmet.
+
+når bruker har gjettet rett, hentes tiden på døgnet og gi melding ut fra tid:
+"Welcome to the Club"
+
+Morgen kl 7-11 (beskjed "good moorning") 
+ettermiddag 12-17 (good evening)  og 
+kveld 17-00 (good night)
+
+
+
+Console.WriteLine("Hello to get entry please do following");
+Console.WriteLine("name the one of the three highest mountains in the world:");   --  /sier hei og gir informasjon til bruker om hva neste steg er
+
+
+string? inputLine = Console.ReadLine();						--- sjekk om brukeren har trykket noen verdi	
+
+string guess = "";								
+if (inputLine != null)								----- viss brukeren ikke har lagt inn noe verdi skal programmet 
+										gi beskjed om at ingen verdi har blitt gitt og programmet 											slår seg av.
+											
+    guess = inputLine.Trim().ToLower();						--- gjør om bokstavene til små bokstaver og tar bort mellomrom
+
+
+if (string.IsNullOrWhiteSpace(guess))						--- sjekker at meldingen har rette infoen viss bruker gir feil 
+										verdi vil programmet gi beskjeden ( "sorry you didn't enter 											anything try again" og Returnere til slutt(exit)
+    Console.WriteLine("sorry you didn't enter anything try again");
+    Console.ReadLine();
+    return;
+
+
+
+Dictionary<string, string> Mountains = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+        
+
+                    { "Mount Everest", "is correct"},    				-- en samling med stringer som sammensvarer med 
+                    { "K2", "you got that right"   },					hverandre, når brukeren skriver inn en av di riktige 	  
+                    {"Kangchenjunga" , "good work  }					verdiene(mountains) får brukeren en beskjed etterpå.
+											her kan input være både store og små bokstaver(ikke 												sensitiv
+         
+
+if (Mountains.ContainsKey(guess))							--- viss programmet får rette input fra brukeren
+											og da leser korrekt verdi(streng) skal programmet 
+ Console.WriteLine(Mountains[guess]);							finne current tid og derfra bruke den verdien til en 												hilsning(greeting)
+
+    int CurrentHour = DateTime.Now.Hour;
+
+    string greeting;
+    switch (CurrentHour)
+
+    
+
+        case int h when (h >= 7 && h <= 11):						---- denne casen gir en "good morning" melding 
+            greeting = "Good Morning";							fra klokken 7-11 går da ut når verdien passer	
+            break;
+
+        case int h when (h >= 12 && h <= 17):						---- denne casen gir beskjeden mellom klokken 12-17 
+            greeting = "Good Evening";							gir da meldingen "Good evening" går da ut når verdien 												passer	
+            break;
+
+        default:
+            greeting = "Good Night";							---- denne gir en "Good Night" melding og da ser ut fra 
+            break;									di andre verdiene og gir da melding ut i fra det 												(klokken 18-00) 
+
+    
+
+    Console.WriteLine("Welcome to the club! have a " + greeting + "!");			--- skriver ut beskjeden "Welcome til the club! 
+											have a "(putter her inn verdien fra datetime/current 												hour og velger ut beskjed fra switch casen ut fra når
+else											på døgnet input ble skrevet)
+
+
+    Console.WriteLine("Sorry that's not one of the three highest mountains! try again"); --- her får bruker en feil melding pga feil verdi input
+
+
+Console.WriteLine("press any key to exit.. ");						--- avslutter program ved å presse en nøkkel
+Console.ReadKey();
+
+
+
+
+

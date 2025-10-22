@@ -1,0 +1,48 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Page-1" id="1ruvuGmfgFWY5rnriTi4">
+    <mxGraphModel dx="1106" dy="661" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S3myi4kGfOFfR7P62BPV-1" value="&lt;font size=&quot;3&quot;&gt;Info på hvordan &quot;logge seg inn&quot;&lt;/font&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;i programmet&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+          <mxGeometry x="65" y="20" width="120" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="l-OeF4e5uMYFvLLdqa5F-2" value="&lt;font size=&quot;3&quot;&gt;Riktig input gå videre&lt;/font&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+          <mxGeometry x="210" y="470" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="vtSssl6WU4T0fWsFBOrR-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l-OeF4e5uMYFvLLdqa5F-9" target="l-OeF4e5uMYFvLLdqa5F-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l-OeF4e5uMYFvLLdqa5F-9" value="&lt;div&gt;&lt;font size=&quot;3&quot;&gt;sjekk tid på dagen&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+          <mxGeometry x="380" y="230" width="140" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="l-OeF4e5uMYFvLLdqa5F-16" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;skriv ut hilsning ut fra verdien brukeren avgir og tar med tiden på dagen med i hilsningen&lt;/font&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+          <mxGeometry x="610" y="870" width="180" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="vtSssl6WU4T0fWsFBOrR-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l-OeF4e5uMYFvLLdqa5F-21" target="vtSssl6WU4T0fWsFBOrR-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l-OeF4e5uMYFvLLdqa5F-21" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Sjekke om input/ riktig input&lt;/font&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+          <mxGeometry x="65" y="190" width="135" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="l-OeF4e5uMYFvLLdqa5F-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.448;entryY=-0.019;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="S3myi4kGfOFfR7P62BPV-1" target="l-OeF4e5uMYFvLLdqa5F-21" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vtSssl6WU4T0fWsFBOrR-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.557;entryY=0.036;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="l-OeF4e5uMYFvLLdqa5F-21" target="l-OeF4e5uMYFvLLdqa5F-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vtSssl6WU4T0fWsFBOrR-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.907;entryY=0.993;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="l-OeF4e5uMYFvLLdqa5F-2" target="l-OeF4e5uMYFvLLdqa5F-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vtSssl6WU4T0fWsFBOrR-9" value="feil input går ut av programmet" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="10" y="630" width="130" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="vtSssl6WU4T0fWsFBOrR-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="vtSssl6WU4T0fWsFBOrR-9" target="vtSssl6WU4T0fWsFBOrR-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
